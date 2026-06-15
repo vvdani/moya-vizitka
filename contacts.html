@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        </header>
+
+    <div class="content">
+        <h2>Как со мной связаться</h2>
+        
+        <p><strong>Telegram:</strong> @vovchik_isit</p>
+        <p><strong>Email:</strong> vvdaniloff2@yandex.ru</p>
+        <p><strong>GitHub:</strong> github.com/vvdani (пока пустой)</p>
+
+        <h3>Напиши мне</h3>
+
+        <form id="feedback-form" class="contact-form">
+            <div class="form-group">
+                <label for="fullname">ФИО (Фамилия Имя Отчество):</label>
+                <input type="text" id="fullname" name="fullname" required placeholder="Иванов Иван Иванович">
+            </div>
+
+            <div id="parsed-name" class="parsed-name-block">Введи ФИО</div>
+
+            <div class="form-group">
+                <label for="phone">Телефон:</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+7 (XXX) XXX-XX-XX">
+            </div>
+
+            <div class="form-group">
+                <label for="desired-date">Желаемая дата связи:</label>
+                <input type="date" id="desired-date" name="desired-date" required>
+                <span id="date-error" class="date-error-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="photo">Твоё фото (если хочешь показать):</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <img id="photo-preview" class="photo-preview" alt="Предпросмотр фото">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="6" required placeholder="Напиши что-нибудь..."></textarea>
+            </div>
+
+            <div class="form-submit-wrapper">
+                <button type="submit" class="submit-btn">Отправить</button>
+            </div>
+        </form>
+    </div>
+
+    <div id="modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Спасибо за заявку!</h2>
+            <p>
+                Я постараюсь ответить максимально быстро.<br>
+                Хорошего дня! 😊
+            </p>
+            <button type="button" id="close-modal-btn">Закрыть</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Вова. Все права не защищены.</p>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

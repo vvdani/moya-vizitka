@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навыки</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        </header>
+
+    <div class="content">
+        <h2>Что я умею (примерно)</h2>
+
+        <p id="time-greeting" style="text-align:center; font-size:1.5rem; color:#7f4470; margin:20px 0;"></p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Навык</th>
+                    <th>Уровень</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>HTML</td><td>плохо</td></tr>
+                <tr><td>CSS</td><td>плохо</td></tr>
+                <tr><td>JavaScript</td><td>плохо</td></tr>
+                <tr><td>Python</td><td>пойдет</td></tr>
+                <tr><td>Git</td><td>пойдет</td></tr>
+            </tbody>
+        </table>
+
+        <h3 style="margin-top: 40px;">Список пользователей (Fetch API)</h3>
+        <div style="margin-bottom: 15px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <input type="text" id="table-search" placeholder="Поиск по имени или email..." style="padding: 10px; width: 60%; max-width: 250px;">
+            <select id="table-sort" style="padding: 10px;">
+                <option value="id">Сортировка: По ID</option>
+                <option value="name">Сортировка: По имени</option>
+            </select>
+        </div>
+
+        <div id="api-table-container">
+            </div>
+
+        <h3 style="margin-top: 40px;">Калькулятор</h3>
+        <div class="calculator">
+            <div class="calc-display" id="calc-display">0</div>
+            <div class="calc-buttons">
+                <button type="button" class="calc-btn calc-btn-fn" data-action="clear">C</button>
+                <button type="button" class="calc-btn calc-btn-fn" data-action="backspace">←</button>
+                <button type="button" class="calc-btn calc-btn-op" data-action="operator" data-value="/">÷</button>
+                <button type="button" class="calc-btn calc-btn-op" data-action="operator" data-value="*">×</button>
+
+                <button type="button" class="calc-btn" data-action="digit" data-value="7">7</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="8">8</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="9">9</button>
+                <button type="button" class="calc-btn calc-btn-op" data-action="operator" data-value="-">−</button>
+
+                <button type="button" class="calc-btn" data-action="digit" data-value="4">4</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="5">5</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="6">6</button>
+                <button type="button" class="calc-btn calc-btn-op" data-action="operator" data-value="+">+</button>
+
+                <button type="button" class="calc-btn" data-action="digit" data-value="1">1</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="2">2</button>
+                <button type="button" class="calc-btn" data-action="digit" data-value="3">3</button>
+                <button type="button" class="calc-btn calc-btn-eq" data-action="equals">=</button>
+
+                <button type="button" class="calc-btn calc-btn-zero" data-action="digit" data-value="0">0</button>
+                <button type="button" class="calc-btn" data-action="decimal">.</button>
+            </div>
+        </div>
+
+        <h3>Конвертер валют (примерный курс на март 2026)</h3>
+        <div style="max-width:400px; margin:0 auto 40px; padding:15px; background:#f9f9f9; border-radius:8px;">
+            <input type="number" id="rub-amount" placeholder="Сумма в ₽" style="width:100%; margin-bottom:10px;">
+            <select id="currency" style="width:100%; padding:8px; margin-bottom:10px;">
+                <option value="USD">Доллары (USD)</option>
+                <option value="EUR">Евро (EUR)</option>
+                <option value="CNY">Юани (CNY)</option>
+            </select>
+            <button id="convert-btn" style="display:block; margin:0 auto; padding:10px 30px;">Конвертировать</button>
+            <p id="convert-result" style="text-align:center; font-weight:bold; font-size:1.2rem; margin-top:15px;">—</p>
+        </div>
+
+        <h3>Что хочу выучить в ближайший год</h3>
+        <ol>
+            <li>Нормально разбираться в JavaScript</li>
+            <li>Научиться React</li>
+            <li>Делать красивые сайты без боли</li>
+            <li>Попробовать backend (Node.js или Python + Flask)</li>
+        </ol>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Вова. Все права не защищены.</p>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
